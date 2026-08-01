@@ -1,0 +1,6 @@
+{
+  "name": "Nexus AI",
+  "description": "Official homepage for Nexus AI - The Future of Intelligent Conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

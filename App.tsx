@@ -1,21 +1,21 @@
 import React, { useState, useEffect } from 'react';
-import { Navbar } from './components/Navbar';
-import { Hero } from './components/Hero';
-import { LivePreview } from './components/LivePreview';
-import { Features } from './components/Features';
-import { WhyNexus } from './components/WhyNexus';
-import { AppShowcase } from './components/AppShowcase';
-import { DownloadSection } from './components/DownloadSection';
-import { TrustSection } from './components/TrustSection';
-import { Footer } from './components/Footer';
-import { MouseCursorGlow } from './components/MouseCursorGlow';
-import { ScrollProgress } from './components/ScrollProgress';
-import { LoadingScreen } from './components/LoadingScreen';
+import { Navbar } from './.../Navbar';
+import { Hero } from './.../Hero';
+import { LivePreview } from './.../LivePreview';
+import { Features } from './.../Features';
+import { WhyNexus } from './.../WhyNexus';
+import { AppShowcase } from './.../AppShowcase';
+import { DownloadSection } from './.../DownloadSection';
+import { TrustSection } from './.../TrustSection';
+import { Footer } from './.../Footer';
+import { MouseCursorGlow } from './.../MouseCursorGlow';
+import { ScrollProgress } from './.../ScrollProgress';
+import { LoadingScreen } from './.../LoadingScreen';
 
-import { AboutModal } from './components/AboutModal';
-import { PricingModal } from './components/PricingModal';
-import { TryNexusModal } from './components/TryNexusModal';
-import { LegalModals } from './components/LegalModals';
+import { AboutModal } from './.../AboutModal';
+import { PricingModal } from './.../PricingModal';
+import { TryNexusModal } from './.../TryNexusModal';
+import { LegalModals } from './.../LegalModals';
 
 export default function App() {
   const [aboutOpen, setAboutOpen] = useState(false);

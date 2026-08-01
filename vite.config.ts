@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/Nexus-ai-/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
